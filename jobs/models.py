@@ -9,7 +9,7 @@ JOB_TYPE = (
 
 class Job(models.Model):
     user = models.ForeignKey(User,related_name='created_by' ,null=True, on_delete=models.SET_NULL)
-    title = models.CharField(max_length=30, null=False, blank=False)
+    title = models.CharField(max_length=31, null=False, blank=False)
     job_type = models.CharField(max_length=10, null=False, blank=False, choices=JOB_TYPE, default=JOB_TYPE[0][0])
     location = models.CharField(max_length=100, null=False, blank=False)
     description = models.TextField(max_length=500, null=False, blank=False)
